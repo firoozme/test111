@@ -1,0 +1,10 @@
+{
+    "nav": {
+       "home" : "Dashboard",
+       "profile" : "Profile",
+       "verification" : "Verification",
+       "consultations" : "Consultations",
+       "bills" : "Bills",
+       "setting" : "Setting"
+   }
+}
